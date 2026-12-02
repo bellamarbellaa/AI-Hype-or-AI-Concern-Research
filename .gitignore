@@ -1,0 +1,7 @@
+.env
+.chrome-profile/
+data/
+__pycache__/
+.pytest_cache/
+*.docx
+*.xlsx
