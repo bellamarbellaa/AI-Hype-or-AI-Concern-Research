@@ -2,6 +2,16 @@
 
 Statistics final project: *Hype or Concern? How Instagram Reacts to AI*. A hypothesis-testing study of 104 public Instagram posts about AI and their 5,425 visible comments, collected with Selenium and labeled with AI models.
 
+## Conclusion
+
+The study asks whether Instagram users react to AI with hype or with concern. Across the 104 posts and 5,425 comments, six research questions were tested with hypothesis tests (z, t, chi-square, F and correlation/regression), supported by permutation, bootstrap and Mann-Whitney checks.
+
+- **Overall sentiment leans positive.** 76.1% of eligible posts (51 of 67) received mostly positive emotional comments, and the average share of negative comments per post was 25.2%.
+- **Concern topics are not clearly more negative.** There is not enough statistical evidence that posts about AI and jobs or ethics attract more negativity than other AI posts, or that negative and positive comments get different amounts of engagement.
+- **Engagement.** The later sample varied more in engagement than the 20-post pilot. No significant difference in variability was found between Reels and other formats. Likes and comments are strongly correlated (r = 0.798), while follower count explains only 17.2% of the variation in log likes.
+- **Answer to the central question.** Within this dataset, emotional reactions lean toward positivity rather than concern. Positive comments should not be read as enthusiasm for AI itself, because emotional tone and underlying attitude can differ.
+- **Limits.** The sample comes from selected hashtags rather than random sampling, and the AI-generated labels were not fully validated by hand. Future work could use larger samples, systematic label validation and stance analysis.
+
 ## Contents
 
 | Folder | What is in it |
