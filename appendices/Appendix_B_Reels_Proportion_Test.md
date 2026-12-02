@@ -10,4 +10,4 @@
 
 *Table B1. One-proportion z test for the share of Reels*
 
-**Finding.** There is not sufficient evidence that the proportion of Reels differs from one half. Because power is low, this does not show that the proportion equals one half.
+**Finding.** There is not sufficient evidence that the proportion of Reels differs from one half (z = −1.373, P = 0.170). Because power is low (0.532 if the true proportion were 0.60), this does not show that the proportion equals one half.

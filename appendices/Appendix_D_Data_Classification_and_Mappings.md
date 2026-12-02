@@ -9,8 +9,9 @@
 | ai_tools_promo | Practical | 27 |
 | ai_news_hype | Practical | 5 |
 | other | No group (excluded from group comparisons) | 5 |
+| **Total** | | **104** |
 
-*Table D1. Content types and topic groups (Concern 41, Creative 26, Practical 32, Other 5; total 104)*
+*Table D1. Content types and topic groups (Concern 41, Creative 26, Practical 32, Other 5)*
 
 | Emotion | Valence | Comments |
 |---|---|---|
@@ -21,4 +22,4 @@
 
 *Table D2. Comment emotions and valence (total 5,425)*
 
-Longing (wanting what is shown) counts as positive. Moving it to excluded leaves the 51 of 67 split in Q1 unchanged.
+The number of predominantly positive posts remained unchanged at 51 out of 67 eligible posts when longing was moved to the excluded group. Therefore, the primary finding associated with Q1 was not sensitive to this particular classification adjustment. Nevertheless, this assessment does not establish the overall accuracy of AI-generated emotional classifications.
