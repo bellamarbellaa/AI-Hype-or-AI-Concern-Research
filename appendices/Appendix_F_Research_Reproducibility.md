@@ -1,6 +1,6 @@
 # Appendix F. Research Reproducibility
 
-The data files live in the project's `data` folder (not included in this repository). `posts.csv` and `comments.csv` hold the raw scrape. `posts_labeled.csv` and `comments_labeled.csv` hold the labeled data used in the analysis.
+Anonymized copies of the data files are in `dataset/`. `posts.csv` and `comments.csv` hold the collected data. `posts_labeled.csv` and `comments_labeled.csv` hold the labeled data used in the analysis. The original scraped files are not published.
 
 | Step | Script |
 |---|---|
@@ -19,4 +19,4 @@ All permutation and bootstrap resampling procedures were conducted using 10,000 
 
 The accompanying datasets, analytical workbook, and supporting scripts document the research process, allowing the statistical calculations and reported findings to be independently reviewed and reproduced.
 
-Identifiable account information and post links should be anonymized before the datasets are shared to protect the privacy of Instagram users.
+Usernames and post links in the shared datasets have been anonymized to protect the privacy of Instagram users.

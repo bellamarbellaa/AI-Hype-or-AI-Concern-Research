@@ -1,6 +1,6 @@
 # Appendix E. Excel Workbook Documentation
 
-All calculations are in the workbook `Hypothesis_Testing_AI_Instagram.xlsx` (not included in this repository because it contains the scraped data). The Story sheet presents the study in the same four chapters as the report. Every question sheet opens and closes with a short note on where it fits. Every statistic, P-value, critical value, decision and finding is a live formula. Changing an input such as α, the emotion mapping or the minimum number of comments updates every test. Values that Excel cannot compute (Shapiro–Wilk P-values, the Mann–Whitney test and the resampled values) were calculated in Python and are marked in blue with a note.
+All calculations are in the workbook `Hypothesis_Testing_AI_Instagram.xlsx` (in `workbook/`, with usernames and post links anonymized). The Story sheet presents the study in the same four chapters as the report. Every question sheet opens and closes with a short note on where it fits. Every statistic, P-value, critical value, decision and finding is a live formula. Changing an input such as α, the emotion mapping or the minimum number of comments updates every test. Values that Excel cannot compute (Shapiro–Wilk P-values, the Mann–Whitney test and the resampled values) were calculated in Python and are marked in blue with a note.
 
 | Sheet | Contents |
 |---|---|
