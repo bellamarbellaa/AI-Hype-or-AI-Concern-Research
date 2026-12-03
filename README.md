@@ -16,7 +16,7 @@ The study asks whether Instagram users react to AI with hype or with concern. Ac
 
 | Folder | What is in it |
 |---|---|
-| `report/` | The final research report as a Word file ("How Does Instagram Feel About AI Hype"), with the same content as the Google Doc |
+| `report/` | The final research report, "AI Hype or AI Concern?", as a Word file and a PDF |
 | `appendices/` | The content of Appendices A to F (Poisson test, Reels proportion test, resampling and robustness, category mappings, Excel workbook documentation, reproducibility) |
 | `dataset/` | Anonymized CSV copies of the datasets: `posts.csv` and `comments.csv` (collected data), `posts_labeled.csv` and `comments_labeled.csv` (with content types and emotion labels). Usernames and post links are ID codes; phone numbers and handles typed inside comments are masked as [phone] and [handle] |
 | `workbook/` | `Hypothesis_Testing_AI_Instagram.xlsx`, the analysis workbook with all calculations, tests and charts. Instagram usernames and post links are replaced by ID codes (user_0001, post_001); every statistic is unchanged |
